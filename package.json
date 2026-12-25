@@ -1,1 +1,8 @@
-package.json
+{
+  "scripts": {
+    "start": "npx serve . -l 8080"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
